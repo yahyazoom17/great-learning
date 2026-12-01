@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "Verilog for Digital Design course completion certificate for Vishal J",
+  title:
+    "Verilog for Digital Design course completion certificate for Vishal J",
   description:
     "The certificate verifies that Vishal J has successfully completed the free course Verilog for Digital",
 };
@@ -59,7 +60,7 @@ export default function CertificatePage() {
           <section className="w-full lg:flex-1 lg:min-w-0">
             <div className="bg-white shadow-[0_2px_16px_rgba(15,23,42,0.08)]">
               <Image
-                src="/v-certificate.jpeg"
+                src="/v-certificate.jpg"
                 alt="Certificate of Completion awarded to Vishal J for Verilog for Digital Design"
                 width={2528}
                 height={1782}
@@ -69,22 +70,16 @@ export default function CertificatePage() {
             </div>
 
             <p className="mt-3 lg:mt-3.5 text-[13.5px] lg:text-[14px] leading-[1.7] lg:leading-[1.5] text-[#334155]">
-              The certificate above verifies that Vishal J has
-              successfully completed the course{" "}
-              <a
-                href="#"
-                className="text-[#1d6ee3] hover:underline"
-              >
+              The certificate above verifies that Vishal J has successfully
+              completed the course{" "}
+              <a href="#" className="text-[#1d6ee3] hover:underline">
                 Verilog for Digital Design
               </a>
             </p>
           </section>
 
           {/* Right Column: Course Info & Skills */}
-          <aside
-            id="course-details"
-            className="w-full lg:w-[278px] shrink-0"
-          >
+          <aside id="course-details" className="w-full lg:w-[278px] shrink-0">
             <p className="text-[16.5px] lg:text-[15px] leading-[1.4] text-[#475569]">
               Course completed by{" "}
               <span className="lg:block lg:text-[16px] lg:font-medium lg:leading-[1.4] lg:text-[#1e293b]">
