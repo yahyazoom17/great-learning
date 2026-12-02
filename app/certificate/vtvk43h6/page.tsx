@@ -60,7 +60,7 @@ export default function CertificatePage() {
           <section className="w-full lg:flex-1 lg:min-w-0">
             <div className="bg-white shadow-[0_2px_16px_rgba(15,23,42,0.08)]">
               <Image
-                src="/d-certificate.jpeg"
+                src="/d-certificate.jpg"
                 alt="Certificate of Completion awarded to Vignesh V for Verilog for Digital Design"
                 width={2528}
                 height={1782}
